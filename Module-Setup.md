@@ -32,8 +32,8 @@ or
 
 https://github.com/b4oshany/DrupalCall/tree/master/sites/all/libraries
 
-***NOTE*** Each module suppose to have a VERSION file in its static folder. Create a VERSION file and add the version number to it, e.g.
-***fontawsome/VERSION***
+***NOTE*** Each module should have a VERSION file in its static folder. Create a VERSION file and add the version number to it, e.g.
+***fontawesome/VERSION***
 ```
 4.3.0
 ```
